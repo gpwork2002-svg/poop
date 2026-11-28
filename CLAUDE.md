@@ -4,7 +4,7 @@ Standing instructions for any Claude session working in this repo. Read this fir
 `docs/brief.md` for the full background and decisions so far.
 
 ## Who this is for
-Gabriel Azzolini Paiva (they/them unless Gabriel says otherwise): photographer, researcher,
+Gabriel Azzolini Paiva (he/him, confirmed 2026-11-28): photographer, researcher,
 visual archivist. B.S. Psychedelic Studies, CIIS (inaugural cohort, Aug 2026). Photography &
 digitization intern at the Terence McKenna Archive (Lux Natura). SF Bay Area.
 

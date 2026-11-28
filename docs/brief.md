@@ -56,8 +56,12 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
   one CV line), not as a main section.
 
+- Gabriel uses he/him (confirmed 2026-11-28).
+- Project setup plan (file homes, job-hunt automations, hosting proposal): https://claude.ai/artifact/VmeX2vHv6XhPZbUfT9gyPU
+- Proposal (not yet confirmed): move ~/Desktop/gabrielpaiva-site (plain HTML draft) into this repo and host it free on Netlify or Cloudflare Pages rather than Wix.
+
 ## Open questions
-- Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
+- Is gabrielpaiva.net still live / who hosts it? Where is it registered? Wix account has 6 sites (3 named Gabriel Paiva / Gabriel Paiva Portfolio); unknown which, if any, serves the domain.
 - Look & feel: zine / archive-catalog / early-web — or a blend?
 - How Post-Dose appears on the site (link out, section, or its own site later).
 - Where gp.canna goes.
