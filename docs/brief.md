@@ -1,10 +1,14 @@
 # Website brief — living document
 
-Last updated: 2026-11-28. Update this file at the end of every working session.
+Last updated: 2026-11-30. Update this file at the end of every working session.
 
 ## Where we are
-Discovery conversation. Goal, audience and point of view are settled (below). Next step:
-look and feel — show 2–3 visual mockups for Gabriel to react to.
+Build phase (Nov 30 2026). Gabriel picked the "Wall" direction and it is built as a new Wix
+Headless site, "Gabriel Paiva 2027" (metaSiteId 2de889a8-75df-423d-8967-053075fe547a), on a
+free preview address, NOT on gabrielpaiva.org. Pages: index.html (wall of all nine series +
+Writing & Research cards and list), about.html, contact.html (Wix Forms contact form). Next:
+Gabriel reviews the preview; on his yes, move the Premium plan + domain from the old Classic
+site (74db880c) to the new one. Old site stays as a backup.
 
 ## Goal (Gabriel's words)
 "Getting hired in the psychedelic field in either research, creative, collaboration, making a
@@ -53,15 +57,21 @@ Art and culture are "the way to connect to masses and create exponential change.
   not competing sections.
 - Proposal (not yet confirmed): plain, hireable headline up top; voice carried by writing and
   images underneath.
-- Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
-  one CV line), not as a main section.
+- gp.canna is NOT on the site (Gabriel, Nov 29).
+- Platform: Wix. Look: "Wall" (huge name, masonry of all series, color + b&w, series filter),
+  white/black, Bricolage Grotesque. Must keep space for writing/research (Gabriel's rule).
+- No archive-work section; the McKenna Archive job appears only in About text.
+- All nine series stay: No .47, Oscitation, Fury, Progress, Miasma, Westward Veins,
+  Provincial (Philippines), Pariah, Large format.
+- Photos are served from the old site's Wix Media (static.wixstatic.com URLs). Deleting the
+  old site or its media would break them; copy media to the new site before any cleanup.
 
 ## Open questions
-- Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
-- Look & feel: zine / archive-catalog / early-web — or a blend?
+- Gabriel's go-ahead to move the Premium plan + gabrielpaiva.org domain to the new site.
+- Is the domain registered through Wix?
+- Large format: confirm which photos belong (two picks are guesses).
+- Titles/links for the Salvia, IV DMT and ethics papers; PDFs for thesis/essays to link.
 - How Post-Dose appears on the site (link out, section, or its own site later).
-- Where gp.canna goes.
-- Platform/hosting (to decide after look & feel).
 
 ## Draft headline directions (Claude's wording — react, don't adopt)
 - "Researcher, photographer, and archivist working on the history and culture of psychedelics."
