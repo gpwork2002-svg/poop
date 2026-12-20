@@ -1,10 +1,36 @@
 # Website brief — living document
 
-Last updated: 2026-11-28. Update this file at the end of every working session.
+Last updated: 2026-12-20. Update this file at the end of every working session.
 
 ## Where we are
-Discovery conversation. Goal, audience and point of view are settled (below). Next step:
-look and feel — show 2–3 visual mockups for Gabriel to react to.
+Plan agreed 2026-12-20 (four steps):
+1. Refresh the foundation and connect tools: update this brief, pull facts from the Master CV,
+   draft short and long bios for Gabriel to rewrite, check which connectors work. **← in progress**
+2. Choose the look with real mockups: 2–3 distinct directions from Gabriel's own references and
+   photographs; react, pick, refine.
+3. Build the core site: home, work (photography, research, archive as one practice), bio,
+   CV download, links, contact. Hand-built, not a template.
+4. Launch and keep it alive: GoDaddy domain, Instagram/socials, a simple way to add writing,
+   field notes and new plates. Fellowship proposal and collaborations get pages when ready.
+
+## How Gabriel wants this done (2026-12-20)
+- Thorough, iterative and critical on design, content and purpose. Don't leave things out,
+  don't assume: ask questions, be proactive.
+- Claude designs and builds the site. Gabriel's part: give Claude the tools/connectors and react.
+- Go back and forth on concepts and drafts before building anything, to save effort and tokens.
+- Gabriel is put off by generic, same-flavor AI-designed sites. The design has to feel specific.
+
+## What's new since November (from Gabriel, 2026-12-20)
+- Terence McKenna Archive: still there; growing and cementing the role is a priority. CV lists
+  the role as Photography & Digitization Intern, supervised by Klea McKenna.
+- Just landed an internship at Chacruna, starting soon (details not yet on the CV).
+- Wants to propose for the UC Berkeley psychedelic culture fellowship, inspired by the Shulgins
+  recipient and the resulting 2025 exhibition.
+- Wants to collaborate with Klea and other relevant people.
+- Reviving the wet plate practice.
+- Site must hold: CV/resume, portfolio, bio, relevant links.
+- Wants Claude connected to: GoDaddy (domain), Gmail, Instagram/socials, a design tool.
+- Wants to be active in advocacy, networking, building and stewarding.
 
 ## Goal (Gabriel's words)
 "Getting hired in the psychedelic field in either research, creative, collaboration, making a
@@ -57,6 +83,9 @@ Art and culture are "the way to connect to masses and create exponential change.
   one CV line), not as a main section.
 
 ## Open questions
+- Chacruna internship: role title, start date, what it involves (needed for CV and bio).
+- Master CV was last edited Oct 2026: needs Chacruna, and a check that the degree is now conferred.
+- Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
 - Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
 - Look & feel: zine / archive-catalog / early-web — or a blend?
 - How Post-Dose appears on the site (link out, section, or its own site later).
