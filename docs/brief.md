@@ -82,9 +82,26 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
   one CV line), not as a main section.
 
+## Found in Gmail / Drive (2026-12-20)
+- **Chacruna:** Video and Media Support intern. Offer accepted Dec 15; start week of Jan 18, 2027;
+  ~10 hrs/week; Tuesdays stay with the TM Archive. Gabriel wrote a 150-word third-person bio for
+  Chacruna (uses he/his) — good raw material for the site bio.
+- **Domain:** gabrielazzolinipaiva.com registered at GoDaddy Dec 12, 2026 (3 years).
+  GoDaddy "Airo Starter" (AI site builder) trial auto-renewed Dec 19 for a year. gpcanna.net was
+  canceled Dec 10. The old Wix site's Premium plan was canceled Dec 12.
+- **Berkeley fellowship:** BCSP's Psychedelics in Society and Culture program re-opened (Patricia
+  Kubala told Gabriel Dec 17). Per its page: open to researchers without academic affiliation,
+  but needs a UC Berkeley PI sponsor; $5k–$50k individual, up to $100k for teams; 18 months;
+  **applications close March 1, 2027**. 2025 cohort includes Presti and Tucker's Shulgin Archive
+  Exhibit (the inspiration Gabriel named).
+- **Other context:** Gabriel plans to apply to anthropology/psychology PhD programs for fall 2028
+  (Berkeley, McGill near the top). Active outreach in Dec 2026 to archives, alt-process
+  photographers and psychedelic researchers (e.g. Rick Strassman replied warmly).
+
 ## Open questions
-- Chacruna internship: role title, start date, what it involves (needed for CV and bio).
-- Master CV was last edited Oct 2026: needs Chacruna, and a check that the degree is now conferred.
+- Master CV was last edited Oct 2026: needs Chacruna added.
+- Does Gabriel want to keep the Airo subscription? (Likely not, since we're hand-building.)
+- Site deadline: ready before the March 1 fellowship deadline?
 - Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
 - Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
 - Look & feel: zine / archive-catalog / early-web — or a blend?
