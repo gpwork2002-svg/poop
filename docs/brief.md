@@ -101,7 +101,18 @@ Art and culture are "the way to connect to masses and create exponential change.
   (Berkeley, McGill near the top). Active outreach in Dec 2026 to archives, alt-process
   photographers and psychedelic researchers (e.g. Rick Strassman replied warmly).
 
+## Existing site found on Gabriel's Mac (2026-12-20)
+`~/Desktop/Website/` holds `website-plan.md` (dated Dec 12) and `gabriel-website/`: a built static
+site (build.py generates `site/` from `~/Desktop/Photos for Website/_web/`, ~830 photos). Look:
+"pinboard" (kraft paper, taped prints, torn-paper name, black label nav, Josefin Slab type).
+Pages: photography (Miasma, Fury, Oscitation, Veil, Tintypes, Philippines, Landscapes, Utility
+poles, Street and film), research, archive, commercial, about, contact. Planned hosting:
+Cloudflare free plan, nameservers moved from GoDaddy. Not yet live.
+Critique: homepage reads as a photo portfolio (research/archive are two small notes), camera
+product shots sit beside fine art, About page is thin.
+
 ## Open questions
+- Build on the existing pinboard site, or start new directions? (asked 2026-12-20)
 - Master CV was last edited Oct 2026: needs Chacruna added.
 - Does Gabriel want to keep the Airo subscription? (Likely not, since we're hand-building.)
 - Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
