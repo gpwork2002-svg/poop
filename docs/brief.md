@@ -75,6 +75,9 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Adobe Firefly mood board (not yet shared — export to Drive as image/PDF).
 
 ## Decisions so far
+- Bios approved 2026-12-20: see docs/bios.md.
+- Pace: live as soon as it's right, never at the cost of quality; March 1, 2027 (fellowship deadline) is the outer limit.
+- Domain: gabrielazzolinipaiva.com.
 - One site, one through-line: research and photography are two views of the same person,
   not competing sections.
 - Proposal (not yet confirmed): plain, hireable headline up top; voice carried by writing and
@@ -101,7 +104,6 @@ Art and culture are "the way to connect to masses and create exponential change.
 ## Open questions
 - Master CV was last edited Oct 2026: needs Chacruna added.
 - Does Gabriel want to keep the Airo subscription? (Likely not, since we're hand-building.)
-- Site deadline: ready before the March 1 fellowship deadline?
 - Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
 - Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
 - Look & feel: zine / archive-catalog / early-web — or a blend?
