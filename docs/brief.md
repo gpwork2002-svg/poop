@@ -75,6 +75,7 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Adobe Firefly mood board (not yet shared — export to Drive as image/PDF).
 
 ## Decisions so far
+- 2026-12-20: Start fresh with new design directions (pinboard site stays on the Mac as reference; its photo selection and alt text are reusable). Concepts are agreed in words first, then mocked up.
 - Bios approved 2026-12-20: see docs/bios.md.
 - Pace: live as soon as it's right, never at the cost of quality; March 1, 2027 (fellowship deadline) is the outer limit.
 - Domain: gabrielazzolinipaiva.com.
@@ -112,7 +113,6 @@ Critique: homepage reads as a photo portfolio (research/archive are two small no
 product shots sit beside fine art, About page is thin.
 
 ## Open questions
-- Build on the existing pinboard site, or start new directions? (asked 2026-12-20)
 - Master CV was last edited Oct 2026: needs Chacruna added.
 - Does Gabriel want to keep the Airo subscription? (Likely not, since we're hand-building.)
 - Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
