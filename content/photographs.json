@@ -1,0 +1,286 @@
+{
+ "series": [
+  {
+   "slug": "miasma",
+   "name": "Miasma",
+   "years": "2022 to 2024",
+   "medium": "Black and white panoramic prints, 24 × 65 in.",
+   "plates": [
+    {
+     "img": "miasma-ridge",
+     "alt": "Fog settling below a forested ridge"
+    },
+    {
+     "img": "miasma-trees",
+     "alt": "Two trees standing in thick fog"
+    },
+    {
+     "img": "miasma-river",
+     "alt": "A river bend under morning fog"
+    },
+    {
+     "img": "miasma-canyon",
+     "alt": "Fog filling a forested canyon"
+    },
+    {
+     "img": "miasma-lone-tree",
+     "alt": "A lone tree at the edge of dense fog"
+    },
+    {
+     "img": "miasma-headlands",
+     "alt": "Headlands and surf fading into fog"
+    }
+   ]
+  },
+  {
+   "slug": "fury",
+   "name": "Fury",
+   "years": "2024",
+   "medium": "Tintype diptych, 11 × 14 in.",
+   "plates": [
+    {
+     "img": "fury-scream",
+     "alt": "Tintype of a person in a knit hat screaming, in profile"
+    },
+    {
+     "img": "fury-hands",
+     "alt": "Tintype of a person clutching their face with both hands"
+    }
+   ]
+  },
+  {
+   "slug": "oscitation",
+   "name": "Oscitation",
+   "years": "2024",
+   "medium": "Tintypes, 5 × 4 in.",
+   "plates": [
+    {
+     "img": "oscitation-1",
+     "alt": "Tintype portrait of a person with long fair hair, mid-yawn"
+    },
+    {
+     "img": "oscitation-2",
+     "alt": "Tintype portrait of a person in a torn sweater, mid-yawn"
+    }
+   ]
+  },
+  {
+   "slug": "veil",
+   "name": "Veil",
+   "years": "2024",
+   "medium": "Tintype portraits.",
+   "plates": [
+    {
+     "img": "veil-2",
+     "alt": "Tintype of a face partly covered by a spread hand"
+    }
+   ]
+  },
+  {
+   "slug": "tintype-portraits",
+   "name": "Tintype portraits",
+   "years": "",
+   "medium": "Wet plate collodion.",
+   "plates": [
+    {
+     "img": "tintype-smoke",
+     "alt": "Tintype portrait of a man with a cigarette in his mouth"
+    },
+    {
+     "img": "tintype-hat",
+     "alt": "Tintype portrait of a person with a knit hat pulled over their eyes"
+    }
+   ]
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines",
+   "years": "2024",
+   "medium": "Street photographs, 10 × 10 in.",
+   "plates": [
+    {
+     "img": "ph-nun",
+     "alt": "A nun with a woven bag at a fish market"
+    },
+    {
+     "img": "ph-boys",
+     "alt": "Two boys leaning on a grey wall"
+    },
+    {
+     "img": "ph-girl",
+     "alt": "A girl running past a painted gate"
+    },
+    {
+     "img": "ph-sacks",
+     "alt": "A person standing on a truck loaded with sacks"
+    },
+    {
+     "img": "ph-overpass",
+     "alt": "A motorbike rider under a concrete overpass"
+    },
+    {
+     "img": "ph-rider",
+     "alt": "A delivery rider on a scooter outside a laboratory building"
+    },
+    {
+     "img": "ph-bunting",
+     "alt": "Coloured bunting in front of a banner, seen through a fence"
+    }
+   ]
+  },
+  {
+   "slug": "utility-poles",
+   "name": "Utility poles",
+   "years": "",
+   "medium": "Prints with brushed edges.",
+   "plates": [
+    {
+     "img": "pole-2",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "pole-9",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "pole-6",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "pole-10",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    }
+   ]
+  },
+  {
+   "slug": "street-and-film",
+   "name": "Street and film",
+   "years": "",
+   "medium": "",
+   "plates": [
+    {
+     "img": "lowrider-teal",
+     "alt": "A teal lowrider with a glowing headlight"
+    },
+    {
+     "img": "lowrider-red",
+     "alt": "A red lowered car with its headlights on"
+    },
+    {
+     "img": "lowrider-impala",
+     "alt": "The back of a black lowrider with round tail lights"
+    },
+    {
+     "img": "flower-wall",
+     "alt": "Purple flowers climbing an old factory building"
+    }
+   ]
+  },
+  {
+   "slug": "landscapes",
+   "name": "Landscapes",
+   "years": "",
+   "medium": "8 × 10 film.",
+   "plates": [
+    {
+     "img": "sonoma",
+     "alt": "A rocky hillside above dense ground cover"
+    }
+   ]
+  },
+  {
+   "slug": "single-photographs",
+   "name": "Single photographs",
+   "years": "",
+   "medium": "",
+   "plates": [
+    {
+     "img": "boat",
+     "alt": "A wrecked wooden boat named Point Reyes on a mudflat"
+    },
+    {
+     "img": "sea-dusk",
+     "alt": "Sea stacks and a headland at dusk"
+    },
+    {
+     "img": "hooded",
+     "alt": "Silhouette of a hooded figure in front of old buildings"
+    },
+    {
+     "img": "light",
+     "alt": "Abstract shapes of refracted light"
+    },
+    {
+     "img": "eyes",
+     "alt": "Close view of a pair of eyes in blue and orange light"
+    },
+    {
+     "img": "blue-tv",
+     "alt": "An old television on a bench by a peeling blue house"
+    }
+   ]
+  }
+ ],
+ "commercial": [
+  {
+   "img": "product-076",
+   "alt": "A Leica M6 hanging from a red strap"
+  },
+  {
+   "img": "work-8",
+   "alt": "Two Leica cameras on a dark surface"
+  },
+  {
+   "img": "work-4",
+   "alt": "A Rolleiflex twin-lens camera"
+  },
+  {
+   "img": "product-036",
+   "alt": "Front of a silver Fujifilm camera"
+  },
+  {
+   "img": "work-9",
+   "alt": "Green Leica binoculars beside an orange bag"
+  },
+  {
+   "img": "work-5",
+   "alt": "A Pentax 17 camera with boxes of film"
+  },
+  {
+   "img": "work-1",
+   "alt": "A black Nikon film camera"
+  },
+  {
+   "img": "work-6",
+   "alt": "Two black and silver vintage lenses"
+  },
+  {
+   "img": "work-7",
+   "alt": "Three lenses lined up on a dark surface"
+  },
+  {
+   "img": "product-056",
+   "alt": "Three-quarter view of a silver Fujifilm camera"
+  },
+  {
+   "img": "work-2",
+   "alt": "A Nikon camera body beside its lens"
+  },
+  {
+   "img": "work-10",
+   "alt": "Green Leica binoculars in an orange bag"
+  },
+  {
+   "img": "product-080",
+   "alt": "A Fujifilm camera hanging from a blue strap"
+  },
+  {
+   "img": "work-3",
+   "alt": "Close view of a Rolleiflex nameplate"
+  },
+  {
+   "img": "product-043",
+   "alt": "Back of a silver Fujifilm camera"
+  }
+ ]
+}

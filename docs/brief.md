@@ -5,11 +5,11 @@ Last updated: 2026-12-20. Update this file at the end of every working session.
 ## Where we are
 Plan agreed 2026-12-20 (four steps):
 1. Refresh the foundation and connect tools: update this brief, pull facts from the Master CV,
-   draft short and long bios for Gabriel to rewrite, check which connectors work. **← in progress**
+   draft short and long bios for Gabriel to rewrite, check which connectors work. Done.
 2. Choose the look with real mockups: 2–3 distinct directions from Gabriel's own references and
-   photographs; react, pick, refine.
+   photographs; react, pick, refine. Done: Gabriel picked "B5, full 1997" (early-web Vaults) and the classic plate page.
 3. Build the core site: home, work (photography, research, archive as one practice), bio,
-   CV download, links, contact. Hand-built, not a template.
+   CV download, links, contact. Hand-built, not a template. **← in progress: first build in site/ (2026-12-21)**
 4. Launch and keep it alive: GoDaddy domain, Instagram/socials, a simple way to add writing,
    field notes and new plates. Fellowship proposal and collaborations get pages when ready.
 
@@ -75,6 +75,9 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Adobe Firefly mood board (not yet shared — export to Drive as image/PDF).
 
 ## Decisions so far
+- 2026-12-21: Look = "The Vaults, full 1997" (canvas board B5): starfield background, gold title on a blue header, green ticker, beveled gray nav buttons, rainbow rules, webring, guestbook. Plate pages follow P2a (prev/next, plate count, details table, strip of the series). Gabriel said "b5. go ahead and create it."
+- 2026-12-21: Site is static HTML built by build.py from content/photographs.json into site/. Images reused from the Dec 12 site's web exports (500 and 1000 px). Preview artifact: https://claude.ai/artifact/EFnHCzgGtwnTMN31hT613L. Mockup canvas: https://claude.ai/artifact/X76Rc7vxAJDqCziYdTiBDA.
+- 2026-12-21: No fake visitor count: the counter shows days since the vaults opened.
 - 2026-12-20: Start fresh with new design directions (pinboard site stays on the Mac as reference; its photo selection and alt text are reusable). Concepts are agreed in words first, then mocked up.
 - Bios approved 2026-12-20: see docs/bios.md.
 - Pace: live as soon as it's right, never at the cost of quality; March 1, 2027 (fellowship deadline) is the outer limit.
@@ -113,6 +116,12 @@ Critique: homepage reads as a photo portfolio (research/archive are two small no
 product shots sit beside fine art, About page is thin.
 
 ## Open questions
+- Which e-mail address goes on the Contact page? (Personal address stays off the site.)
+- Is GP.Canna on the public CV? (Listed on site CV for now, from the Master CV; gpcanna.net was canceled Dec 10.)
+- Photo series: confirm names, years, sizes, which plates belong where, and plate titles. "Province" (on the CV) vs "Philippines" (old site): same series?
+- Entheogen photographs for the site? Five more images (night-window, stairs, street-bags, more poles) not placed.
+- Webring and Links page: which peer sites?
+- Guestbook: real one (needs a small service) or drop it?
 - Master CV was last edited Oct 2026: needs Chacruna added.
 - Does Gabriel want to keep the Airo subscription? (Likely not, since we're hand-building.)
 - Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
