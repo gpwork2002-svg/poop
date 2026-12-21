@@ -16,7 +16,7 @@ UPDATED = "12/21/2026"
 E = html.escape
 
 NAV = [("Home", ""), ("Photographs", "photographs/"), ("Papers", "papers/"),
-       ("McKenna Archive", "archive/"), ("Commissions", "commissions/"), ("Field Notes", "field-notes/"),
+       ("Archive &amp; Chacruna", "archive/"), ("Commissions", "commissions/"), ("Field Notes", "field-notes/"),
        ("About Me", "about/"), ("My CV", "cv/"), ("Guestbook", "guestbook/"), ("Links", "links/"),
        ("Contact", "contact/")]
 
@@ -93,6 +93,12 @@ def home():
 <div><h1>Welcome to my homepage!</h1>
 <p><b>Gabriel Azzolini Paiva</b> is a photographer, researcher, and archivist based in the San Francisco Bay Area, where he grew up. His work centers on the history and culture of psychedelics, and on keeping that history alive as the field changes.</p>
 <p>He digitizes Terence McKenna's journals, letters and photographs at the <a href="archive/">Terence McKenna Archive</a>, joins the Chacruna Institute's video and media team in January 2027, and has spent ten years in wet plate collodion, kallitype and large-format film. <a href="about/">Read more &gt;&gt;</a></p></div></div>
+<hr class="hr">
+<h2>Where I am now</h2>
+<div class="now">
+<a class="nowbox bev" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>Visit the archive room &gt;&gt;</em></a>
+<a class="nowbox bev" href="https://chacruna.net/"><b>Chacruna Institute</b><span>Video and Media Support Intern. Starting January 2027.</span><span>Joining the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</span><em>chacruna.net &gt;&gt;</em></a>
+</div>
 <hr class="hr">
 <h2>What's New? <span class="blink">NEW!</span></h2>
 <ul class="news">
@@ -236,12 +242,17 @@ def papers():
 
 def archive():
     body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>McKenna Archive</b></p>
-<h1>The Terence McKenna Archive</h1>
+<h1>Archive &amp; Media Work</h1>
+<h2>The Terence McKenna Archive</h2>
 <p><b>Photography &amp; Digitization Intern</b>, Lux Natura, San Francisco. December 2025 to now. Supervised by Klea McKenna.</p>
 <p>I digitize fragile primary-source material from 1965 to 1999: journals, correspondence, vintage photographic prints and manuscripts. Each piece becomes an uncompressed preservation master and an access copy, so it can be kept and studied for years to come.</p>
 <p>The work also covers careful handling, file structure, descriptive metadata and quality control, plus reconciling a donor accession against the master inventory and auditing the 458-item audio catalogue.</p>
-<div class="uc"><div><b>UNDER CONSTRUCTION:</b> images from the archive will appear here only with the Archive's OK.</div></div>"""
-    page("archive/index.html", "McKenna Archive", body, active="McKenna Archive")
+<div class="uc"><div><b>UNDER CONSTRUCTION:</b> images from the archive will appear here only with the Archive's OK.</div></div>
+<hr class="hr">
+<h2>Chacruna Institute</h2>
+<p><b>Video and Media Support Intern</b>, starting January 2027.</p>
+<p>Joining the video and media team at the <a href="https://chacruna.net/">Chacruna Institute for Psychedelic Plant Medicines</a>.</p>"""
+    page("archive/index.html", "Archive & Chacruna", body, active="Archive &amp; Chacruna")
 
 
 def commissions():

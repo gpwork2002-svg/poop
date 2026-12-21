@@ -79,3 +79,8 @@ p{margin:0 0 10px}
  .ser .nm{width:auto}.ser td{display:block}
 }
 @media (prefers-reduced-motion:reduce){.mq span,.blink{animation:none}.mq span{padding-left:8px}}
+.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.nowbox{display:flex;flex-direction:column;gap:4px;background:#E8E0FF;padding:12px;text-decoration:none;color:#000!important;font-size:15px}
+.nowbox b{font:bold 17px Arial,Helvetica,sans-serif;color:var(--purple)}.nowbox em{font:13px Arial,Helvetica,sans-serif;color:var(--link);font-style:normal;text-decoration:underline}
+.nowbox:hover{background:#FFFF99}
+@media (max-width:720px){.now{grid-template-columns:minmax(0,1fr)}}
