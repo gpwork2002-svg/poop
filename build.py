@@ -68,6 +68,8 @@ def page(path, title, body, active=None, ticker=TICKER, desc=None):
 
 
 def img(r, key, size=500):
+    if key.startswith("lib:"):
+        return f'{r}img/lib/{"thumb" if size == 500 else "full"}/{key[4:]}.jpg'
     return f"{r}img/{key}-{size}.jpg"
 
 
