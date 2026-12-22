@@ -89,6 +89,15 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
   one CV line), not as a main section.
 
+Dec 22 (Gabriel's answers to the 27 questions):
+- Contact e-mail: gpwork2002@gmail.com is fine to start (Gabriel's explicit exception to the CLAUDE.md rule). It is assembled by script on the Contact page so scrapers miss it. Phone stays off.
+- he/his everywhere. Portrait 2c-warm-close.jpg on About.
+- GP.Canna dropped. No Post-Dose (Altered Times may have taken that project over). No note to Klea.
+- Jokes removed ("best viewed with an open mind", blinking NEW!). New ticker text (Claude's wording, a proposal).
+- Plates labelled "Series No. n" unless Gabriel gives a title. Tintype series come first.
+- CV PDF: generated from the CV page with `node tools/cv-pdf.js` after build.py.
+- Keep Commissions. Chacruna line: starting the week of January 18, 2027.
+
 ## Found in Gmail / Drive (2026-12-20)
 - **Chacruna:** Video and Media Support intern. Offer accepted Dec 15; start week of Jan 18, 2027;
   ~10 hrs/week; Tuesdays stay with the TM Archive. Gabriel wrote a 150-word third-person bio for
@@ -116,20 +125,17 @@ Critique: homepage reads as a photo portfolio (research/archive are two small no
 product shots sit beside fine art, About page is thin.
 
 ## Open questions
-- Which e-mail address goes on the Contact page? (Personal address stays off the site.)
-- Is GP.Canna on the public CV? (Listed on site CV for now, from the Master CV; gpcanna.net was canceled Dec 10.)
-- Photo series: confirm names, years, sizes, which plates belong where, and plate titles. "Province" (on the CV) vs "Philippines" (old site): same series?
-- Entheogen photographs for the site? Five more images (night-window, stairs, street-bags, more poles) not placed.
-- Webring and Links page: which peer sites?
-- Guestbook: real one (needs a small service) or drop it?
-- Master CV was last edited Oct 2026: needs Chacruna added.
-- Does Gabriel want to keep the Airo subscription? (Likely not, since we're hand-building.)
-- Instagram: no direct connector found; options are Buffer, Metricool or Windsor.ai (to decide).
-- Is gabrielpaiva.net still live / who hosts it? (Couldn't reach it from the cloud session.)
-- Look & feel: zine / archive-catalog / early-web — or a blend?
-- How Post-Dose appears on the site (link out, section, or its own site later).
-- Where gp.canna goes.
-- Platform/hosting (to decide after look & feel).
+- Photo series details: Gabriel is correcting them in the Google Sheet "Website photo list (edit me)" (https://docs.google.com/spreadsheets/d/1z2OchlfpaFA6KPSLRvdrEnc5ABMMuCUnvX4CCsJce9s). Rebuild content/photographs.json from it.
+- Luzon vs Philippines vs Province: Gabriel thinks "Luzon" was the Martin Wong Gallery show name, but the Master CV lists the Martin Wong solo show as Entheogen. Confirm.
+- Entheogen series: which photos? No folder or file named Entheogen or Luzon in Desktop/Website/Photos for Website.
+- More photos plus academic material (CIIS, internships) wanted on the site: pick from the photo folder.
+- Webring and Links page: Gabriel unsure; Claude to propose a list.
+- Guestbook: yes, a real one. Pick a free service that works on GoDaddy static hosting.
+- Visitor stats and an Instagram strip on home: yes. Pick tools that work on GoDaddy hosting.
+- Hosting: GoDaddy (not Cloudflare). Work out which GoDaddy plan serves a static site; Airo not canceled yet.
+- Field notes: Gabriel said "ok?" to setting it up; format still open.
+- Chacruna: Gabriel's application mentions photographing and filming a Botanical Dimensions event with Kat Harrison. Ask before adding to the site or CV.
+- Fellowship page: after March 2027.
 
 ## Draft headline directions (Claude's wording — react, don't adopt)
 - "Researcher, photographer, and archivist working on the history and culture of psychedelics."
