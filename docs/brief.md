@@ -136,6 +136,8 @@ product shots sit beside fine art, About page is thin.
 - Field notes: Gabriel said "ok?" to setting it up; format still open.
 - Chacruna: Gabriel's application mentions photographing and filming a Botanical Dimensions event with Kat Harrison. Ask before adding to the site or CV.
 - Fellowship page: after March 2027.
+- Full library (Dec 22): Gabriel wants the whole portfolio browsable, with curated featured series on top. 578 photos from Desktop/Website/Photos for Website are in content/library.json (15 collections, groups sorted by eye on Dec 12, unconfirmed). Left out on purpose: 103 family snapshots and ID documents, 46 archive images by other photographers, the CIIS logo. Gabriel corrects groups in the Google Sheet "Website photo library (edit me)" (https://docs.google.com/spreadsheets/d/1UA5JI88Q6Gmk4OZCpbiEmejTWqEGtb3UQVoCKv5XAgs). Web copies are made on his Mac in Desktop/Website/_site-export (make.py).
+- Preview artifact only shows library thumbnails (too many files to upload); full-size library pages work on the real site.
 
 ## Draft headline directions (Claude's wording — react, don't adopt)
 - "Researcher, photographer, and archivist working on the history and culture of psychedelics."
