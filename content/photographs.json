@@ -1,0 +1,891 @@
+{
+ "series": [
+  {
+   "slug": "oscitation",
+   "name": "Oscitation",
+   "years": "2024",
+   "medium": "Tintypes, 5 × 4 in.",
+   "plates": [
+    {
+     "img": "oscitation-1",
+     "alt": "Tintype portrait of a person with long fair hair, mid-yawn"
+    },
+    {
+     "img": "oscitation-2",
+     "alt": "Tintype portrait of a person in a torn sweater, mid-yawn"
+    }
+   ]
+  },
+  {
+   "slug": "fury",
+   "name": "Fury",
+   "years": "2024",
+   "medium": "Tintype diptych, 11 × 14 in.",
+   "plates": [
+    {
+     "img": "fury-scream",
+     "alt": "Tintype of a person in a knit hat screaming, in profile"
+    },
+    {
+     "img": "fury-hands",
+     "alt": "Tintype of a person clutching their face with both hands"
+    },
+    {
+     "img": "lib:1",
+     "alt": "Photograph from the Fury series",
+     "file": "1.jpg"
+    },
+    {
+     "img": "lib:11",
+     "alt": "Photograph from the Fury series",
+     "file": "11.jpg"
+    },
+    {
+     "img": "lib:12",
+     "alt": "Photograph from the Fury series",
+     "file": "12.jpg"
+    },
+    {
+     "img": "lib:3",
+     "alt": "Photograph from the Fury series",
+     "file": "3.jpg"
+    },
+    {
+     "img": "lib:5",
+     "alt": "Photograph from the Fury series",
+     "file": "5.jpg"
+    },
+    {
+     "img": "lib:6",
+     "alt": "Photograph from the Fury series",
+     "file": "6.jpg"
+    },
+    {
+     "img": "lib:9",
+     "alt": "Photograph from the Fury series",
+     "file": "9.jpg"
+    },
+    {
+     "img": "lib:img20231120-10425923",
+     "alt": "Photograph from the Fury series",
+     "file": "img20231120_10425923.jpg"
+    },
+    {
+     "img": "lib:img20231120-11023410",
+     "alt": "Photograph from the Fury series",
+     "file": "img20231120_11023410.jpg"
+    },
+    {
+     "img": "lib:img20231120-11194076",
+     "alt": "Photograph from the Fury series",
+     "file": "img20231120_11194076.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "veil",
+   "name": "Veil",
+   "years": "2024",
+   "medium": "Tintype portraits.",
+   "plates": [
+    {
+     "img": "veil-2",
+     "alt": "Tintype of a face partly covered by a spread hand"
+    }
+   ]
+  },
+  {
+   "slug": "tintype-portraits",
+   "name": "Tintype portraits",
+   "years": "",
+   "medium": "Wet plate collodion.",
+   "plates": [
+    {
+     "img": "tintype-smoke",
+     "alt": "Tintype portrait of a man with a cigarette in his mouth"
+    },
+    {
+     "img": "tintype-hat",
+     "alt": "Tintype portrait of a person with a knit hat pulled over their eyes"
+    },
+    {
+     "img": "lib:img20240207-14165299",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "img20240207_14165299.jpg"
+    },
+    {
+     "img": "lib:web-1600px-03-image6",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "web 1600px - 03_image6.jpg"
+    },
+    {
+     "img": "lib:z1",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "z1.jpg"
+    },
+    {
+     "img": "lib:2a-warm",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "2a-warm.jpg"
+    },
+    {
+     "img": "lib:2b-silver",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "2b-silver.jpg"
+    },
+    {
+     "img": "lib:2c-warm-close",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "2c-warm-close.jpg"
+    },
+    {
+     "img": "lib:web-1600px-01-image1",
+     "alt": "Photograph from the Tintype portraits series",
+     "file": "web 1600px - 01_image1.jpeg"
+    }
+   ]
+  },
+  {
+   "slug": "miasma",
+   "name": "Miasma",
+   "years": "2022 to 2024",
+   "medium": "Black and white panoramic prints, 24 × 65 in.",
+   "plates": [
+    {
+     "img": "miasma-ridge",
+     "alt": "Fog settling below a forested ridge"
+    },
+    {
+     "img": "miasma-trees",
+     "alt": "Two trees standing in thick fog"
+    },
+    {
+     "img": "miasma-river",
+     "alt": "A river bend under morning fog"
+    },
+    {
+     "img": "miasma-canyon",
+     "alt": "Fog filling a forested canyon"
+    },
+    {
+     "img": "miasma-lone-tree",
+     "alt": "A lone tree at the edge of dense fog"
+    },
+    {
+     "img": "miasma-headlands",
+     "alt": "Headlands and surf fading into fog"
+    },
+    {
+     "img": "lib:13",
+     "alt": "Photograph from the Miasma series",
+     "file": "13.jpg"
+    },
+    {
+     "img": "lib:62eaf80d-7882-488a-8c86-019704de6d6a",
+     "alt": "Photograph from the Miasma series",
+     "file": "62EAF80D-7882-488A-8C86-019704DE6D6A.jpg"
+    },
+    {
+     "img": "lib:b0000525",
+     "alt": "Photograph from the Miasma series",
+     "file": "B0000525.jpg"
+    },
+    {
+     "img": "lib:b0000534",
+     "alt": "Photograph from the Miasma series",
+     "file": "B0000534.jpg"
+    },
+    {
+     "img": "lib:b0000541",
+     "alt": "Photograph from the Miasma series",
+     "file": "B0000541.jpg"
+    },
+    {
+     "img": "lib:b0001293-edit",
+     "alt": "Photograph from the Miasma series",
+     "file": "B0001293-Edit.jpg"
+    },
+    {
+     "img": "lib:web-1600px-09-image28",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 09_image28.jpg"
+    },
+    {
+     "img": "lib:dscf2353",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF2353.jpg"
+    },
+    {
+     "img": "lib:dscf2369",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF2369.jpg"
+    },
+    {
+     "img": "lib:dscf2373",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF2373.jpg"
+    },
+    {
+     "img": "lib:dscf2698",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF2698.jpg"
+    },
+    {
+     "img": "lib:web-1600px-12-image35",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 12_image35.jpg"
+    },
+    {
+     "img": "lib:dscf2833",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF2833.jpg"
+    },
+    {
+     "img": "lib:dscf2849",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF2849.jpg"
+    },
+    {
+     "img": "lib:dscf9313",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9313.jpg"
+    },
+    {
+     "img": "lib:web-1600px-14-image39",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 14_image39.jpg"
+    },
+    {
+     "img": "lib:dscf9357-edit",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9357-Edit.jpg"
+    },
+    {
+     "img": "lib:dscf9358",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9358.jpg"
+    },
+    {
+     "img": "lib:dscf9361",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9361.jpg"
+    },
+    {
+     "img": "lib:dscf9370",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9370.jpg"
+    },
+    {
+     "img": "lib:web-1600px-10-image30",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 10_image30.jpg"
+    },
+    {
+     "img": "lib:dscf9372",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9372.jpg"
+    },
+    {
+     "img": "lib:dscf9401",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9401.jpg"
+    },
+    {
+     "img": "lib:web-1600px-13-image37",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 13_image37.jpg"
+    },
+    {
+     "img": "lib:dscf9410",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9410.jpg"
+    },
+    {
+     "img": "lib:dscf9414-edit-edit",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9414-Edit-Edit.jpg"
+    },
+    {
+     "img": "lib:dscf9424-edit-edit",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9424-Edit-Edit.jpg"
+    },
+    {
+     "img": "lib:dscf9434",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9434.jpg"
+    },
+    {
+     "img": "lib:web-1600px-13-image36",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 13_image36.jpg"
+    },
+    {
+     "img": "lib:dscf9768",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9768.jpg"
+    },
+    {
+     "img": "lib:dscf9769",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9769.jpg"
+    },
+    {
+     "img": "lib:dscf9771",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9771.jpg"
+    },
+    {
+     "img": "lib:dscf9783",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9783.jpg"
+    },
+    {
+     "img": "lib:dscf9788",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9788.jpg"
+    },
+    {
+     "img": "lib:dscf9790-2",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9790-2.jpg"
+    },
+    {
+     "img": "lib:dscf9790-3",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9790-3.jpg"
+    },
+    {
+     "img": "lib:dscf9790",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9790.jpg"
+    },
+    {
+     "img": "lib:dscf9791",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9791.jpg"
+    },
+    {
+     "img": "lib:dscf9796",
+     "alt": "Photograph from the Miasma series",
+     "file": "DSCF9796.jpg"
+    },
+    {
+     "img": "lib:gabrielpaiva-1-6",
+     "alt": "Photograph from the Miasma series",
+     "file": "GabrielPaiva-1-6.jpg"
+    },
+    {
+     "img": "lib:gabrielpaiva-1-8",
+     "alt": "Photograph from the Miasma series",
+     "file": "GabrielPaiva-1-8.jpg"
+    },
+    {
+     "img": "lib:web-1600px-09-image29",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 09_image29.jpg"
+    },
+    {
+     "img": "lib:gabrielpaiva-1-9",
+     "alt": "Photograph from the Miasma series",
+     "file": "GabrielPaiva-1-9.jpg"
+    },
+    {
+     "img": "lib:web-1600px-14-image38",
+     "alt": "Photograph from the Miasma series",
+     "file": "web 1600px - 14_image38.jpg"
+    },
+    {
+     "img": "lib:img-6215",
+     "alt": "Photograph from the Miasma series",
+     "file": "IMG_6215.JPG"
+    },
+    {
+     "img": "lib:sdasda1",
+     "alt": "Photograph from the Miasma series",
+     "file": "sdasda1.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines",
+   "years": "2024",
+   "medium": "Street photographs, 10 × 10 in.",
+   "plates": [
+    {
+     "img": "ph-nun",
+     "alt": "A nun with a woven bag at a fish market"
+    },
+    {
+     "img": "ph-boys",
+     "alt": "Two boys leaning on a grey wall"
+    },
+    {
+     "img": "ph-girl",
+     "alt": "A girl running past a painted gate"
+    },
+    {
+     "img": "ph-sacks",
+     "alt": "A person standing on a truck loaded with sacks"
+    },
+    {
+     "img": "ph-overpass",
+     "alt": "A motorbike rider under a concrete overpass"
+    },
+    {
+     "img": "ph-rider",
+     "alt": "A delivery rider on a scooter outside a laboratory building"
+    },
+    {
+     "img": "ph-bunting",
+     "alt": "Coloured bunting in front of a banner, seen through a fence"
+    }
+   ]
+  },
+  {
+   "slug": "landscapes",
+   "name": "Landscapes",
+   "years": "",
+   "medium": "8 × 10 film.",
+   "plates": [
+    {
+     "img": "sonoma",
+     "alt": "A rocky hillside above dense ground cover"
+    },
+    {
+     "img": "lib:45001-edit-2",
+     "alt": "Photograph from the Landscapes series",
+     "file": "45001-Edit-2.jpg"
+    },
+    {
+     "img": "lib:fortbragg-4",
+     "alt": "Photograph from the Landscapes series",
+     "file": "fortbragg-4.jpg"
+    },
+    {
+     "img": "lib:gabe20240221-0118",
+     "alt": "Photograph from the Landscapes series",
+     "file": "gabe20240221_0118.jpg"
+    },
+    {
+     "img": "lib:gabe20240221-0119",
+     "alt": "Photograph from the Landscapes series",
+     "file": "gabe20240221_0119.jpg"
+    },
+    {
+     "img": "lib:gabe20240221-0120",
+     "alt": "Photograph from the Landscapes series",
+     "file": "gabe20240221_0120.jpg"
+    },
+    {
+     "img": "lib:gabe20240221-0122",
+     "alt": "Photograph from the Landscapes series",
+     "file": "gabe20240221_0122.jpg"
+    },
+    {
+     "img": "lib:gabe20240221-0123",
+     "alt": "Photograph from the Landscapes series",
+     "file": "gabe20240221_0123.jpg"
+    },
+    {
+     "img": "lib:img20221130-12290893",
+     "alt": "Photograph from the Landscapes series",
+     "file": "img20221130_12290893.jpg"
+    },
+    {
+     "img": "lib:img20221130-12332799",
+     "alt": "Photograph from the Landscapes series",
+     "file": "img20221130_12332799.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "utility-poles",
+   "name": "Utility poles",
+   "years": "",
+   "medium": "Prints with brushed edges.",
+   "plates": [
+    {
+     "img": "pole-2",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "pole-9",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "pole-6",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "pole-10",
+     "alt": "Utility pole and wires, printed with brushed edges"
+    },
+    {
+     "img": "lib:gabe-1",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-1.jpg"
+    },
+    {
+     "img": "lib:gabe-11",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-11.jpg"
+    },
+    {
+     "img": "lib:gabe-12",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-12.jpg"
+    },
+    {
+     "img": "lib:gabe-13",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-13.jpg"
+    },
+    {
+     "img": "lib:gabe-3",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-3.jpg"
+    },
+    {
+     "img": "lib:gabe-4",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-4.jpg"
+    },
+    {
+     "img": "lib:gabe-5",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-5.jpg"
+    },
+    {
+     "img": "lib:gabe-7",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-7.jpg"
+    },
+    {
+     "img": "lib:gabe-8",
+     "alt": "Photograph from the Utility poles series",
+     "file": "gabe-8.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "street-and-film",
+   "name": "Street and film",
+   "years": "",
+   "medium": "",
+   "plates": [
+    {
+     "img": "lowrider-teal",
+     "alt": "A teal lowrider with a glowing headlight"
+    },
+    {
+     "img": "lowrider-red",
+     "alt": "A red lowered car with its headlights on"
+    },
+    {
+     "img": "lowrider-impala",
+     "alt": "The back of a black lowrider with round tail lights"
+    },
+    {
+     "img": "flower-wall",
+     "alt": "Purple flowers climbing an old factory building"
+    },
+    {
+     "img": "lib:img-0542",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0542.JPG"
+    },
+    {
+     "img": "lib:img-0544",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0544.JPG"
+    },
+    {
+     "img": "lib:img-0545",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0545.JPG"
+    },
+    {
+     "img": "lib:img-0546",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0546.JPG"
+    },
+    {
+     "img": "lib:img-0547",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0547.JPG"
+    },
+    {
+     "img": "lib:img-0554",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0554.JPG"
+    },
+    {
+     "img": "lib:img-0555",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0555.JPG"
+    },
+    {
+     "img": "lib:img-0556",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0556.JPG"
+    },
+    {
+     "img": "lib:img-0557",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0557.JPG"
+    },
+    {
+     "img": "lib:img-0558",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0558.JPG"
+    },
+    {
+     "img": "lib:img-6814",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6814.JPG"
+    },
+    {
+     "img": "lib:img-0559",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0559.JPG"
+    },
+    {
+     "img": "lib:img-0560",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0560.JPG"
+    },
+    {
+     "img": "lib:img-6566",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6566.JPG"
+    },
+    {
+     "img": "lib:img-0561",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0561.JPG"
+    },
+    {
+     "img": "lib:img-6542",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6542.JPG"
+    },
+    {
+     "img": "lib:img-0562",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_0562.JPG"
+    },
+    {
+     "img": "lib:img-6559",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6559.JPG"
+    },
+    {
+     "img": "lib:img-6565",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6565.JPG"
+    },
+    {
+     "img": "lib:img-6649",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6649.JPG"
+    },
+    {
+     "img": "lib:img-6651",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6651.JPG"
+    },
+    {
+     "img": "lib:img-6658",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6658.JPG"
+    },
+    {
+     "img": "lib:img-6659",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6659.JPG"
+    },
+    {
+     "img": "lib:img-6674",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6674.JPG"
+    },
+    {
+     "img": "lib:img-6675",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6675.JPG"
+    },
+    {
+     "img": "lib:img-6677",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6677.JPG"
+    },
+    {
+     "img": "lib:img-6809",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6809.JPG"
+    },
+    {
+     "img": "lib:img-6810",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6810.JPG"
+    },
+    {
+     "img": "lib:img-6811",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6811.JPG"
+    },
+    {
+     "img": "lib:img-6815",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6815.JPG"
+    },
+    {
+     "img": "lib:img-6823",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_6823.JPG"
+    },
+    {
+     "img": "lib:img-7116",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_7116.JPG"
+    },
+    {
+     "img": "lib:img-8201",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8201.JPG"
+    },
+    {
+     "img": "lib:img-8204",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8204.JPG"
+    },
+    {
+     "img": "lib:img-8210",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8210.JPG"
+    },
+    {
+     "img": "lib:img-8219",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8219.JPG"
+    },
+    {
+     "img": "lib:img-8223",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8223.JPG"
+    },
+    {
+     "img": "lib:img-8226",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8226.JPG"
+    },
+    {
+     "img": "lib:img-8229",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8229.JPG"
+    },
+    {
+     "img": "lib:img-8235",
+     "alt": "Photograph from the Street and film series",
+     "file": "IMG_8235.JPG"
+    }
+   ]
+  },
+  {
+   "slug": "single-photographs",
+   "name": "Single photographs",
+   "years": "",
+   "medium": "",
+   "plates": [
+    {
+     "img": "boat",
+     "alt": "A wrecked wooden boat named Point Reyes on a mudflat"
+    },
+    {
+     "img": "sea-dusk",
+     "alt": "Sea stacks and a headland at dusk"
+    },
+    {
+     "img": "hooded",
+     "alt": "Silhouette of a hooded figure in front of old buildings"
+    },
+    {
+     "img": "light",
+     "alt": "Abstract shapes of refracted light"
+    },
+    {
+     "img": "eyes",
+     "alt": "Close view of a pair of eyes in blue and orange light"
+    },
+    {
+     "img": "blue-tv",
+     "alt": "An old television on a bench by a peeling blue house"
+    }
+   ]
+  }
+ ],
+ "commercial": [
+  {
+   "img": "product-076",
+   "alt": "A Leica M6 hanging from a red strap"
+  },
+  {
+   "img": "work-8",
+   "alt": "Two Leica cameras on a dark surface"
+  },
+  {
+   "img": "work-4",
+   "alt": "A Rolleiflex twin-lens camera"
+  },
+  {
+   "img": "product-036",
+   "alt": "Front of a silver Fujifilm camera"
+  },
+  {
+   "img": "work-9",
+   "alt": "Green Leica binoculars beside an orange bag"
+  },
+  {
+   "img": "work-5",
+   "alt": "A Pentax 17 camera with boxes of film"
+  },
+  {
+   "img": "work-1",
+   "alt": "A black Nikon film camera"
+  },
+  {
+   "img": "work-6",
+   "alt": "Two black and silver vintage lenses"
+  },
+  {
+   "img": "work-7",
+   "alt": "Three lenses lined up on a dark surface"
+  },
+  {
+   "img": "product-056",
+   "alt": "Three-quarter view of a silver Fujifilm camera"
+  },
+  {
+   "img": "work-2",
+   "alt": "A Nikon camera body beside its lens"
+  },
+  {
+   "img": "work-10",
+   "alt": "Green Leica binoculars in an orange bag"
+  },
+  {
+   "img": "product-080",
+   "alt": "A Fujifilm camera hanging from a blue strap"
+  },
+  {
+   "img": "work-3",
+   "alt": "Close view of a Rolleiflex nameplate"
+  },
+  {
+   "img": "product-043",
+   "alt": "Back of a silver Fujifilm camera"
+  }
+ ]
+}
