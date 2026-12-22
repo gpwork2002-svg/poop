@@ -13,6 +13,7 @@ DATA = json.load(open(os.path.join(ROOT, "content", "photographs.json"), encodin
 SERIES = DATA["series"]
 LIB = json.load(open(os.path.join(ROOT, "content", "library.json"), encoding="utf-8"))
 COLS = LIB["collections"]
+FEAT = json.load(open(os.path.join(ROOT, "content", "featured.json"), encoding="utf-8"))["photos"]
 OPENED = "2026-12-20"   # the odometer counts days since this date
 UPDATED = "12/21/2026"
 E = html.escape
@@ -135,15 +136,21 @@ def photographs():
         rows += (f'<tr><td class="nm"><a href="{s["slug"]}/">{E(s["name"])}</a><br>'
                  f'<span class="small">{E(series_line(s))}</span><br><span class="note">{n} plate{"s" if n != 1 else ""}</span></td>'
                  f'<td><div class="strip">{strip}<a class="small" href="{s["slug"]}/">enter &gt;&gt;</a></div></td></tr>')
+    wall = "".join(
+        f'<a href="featured/{n}.html"><img src="{feat_src(r, ref)}" alt="{E(feat_alt(ref))}" loading="lazy"></a>'
+        for n, ref in enumerate(FEAT, 1))
     body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <b>Photographs</b></p>
 <h1>The Photograph Vault</h1>
-<p>Start with the featured series below, or dig through <a href="library/">the full library</a> of {sum(len(c["items"]) for c in COLS)} photographs.</p>
-<h2>Featured series</h2>
+<p>A hand-picked wall up top. Below it, every series and collection, {sum(len(s["plates"]) for s in SERIES) + sum(len(c["items"]) for c in COLS)} photographs in all.</p>
+<h2>Featured</h2>
+<div class="wall">{wall}</div>
+<hr class="hr">
+<h2>Series</h2>
 <p class="small">Jump to: {jump}</p>
 <table class="ser bev">{rows}</table>
 <hr class="hr">
-<h2>The full library</h2>
-<p>Everything else from the darkroom and the camera bag, sorted into collections.</p>
+<h2>More collections</h2>
+<p>Everything else from the darkroom and the camera bag. <a href="library/">See them all on one page &gt;&gt;</a></p>
 {lib_table(r, "library/")}"""
     page(p, "Photographs", body, active="Photographs",
          ticker="*** The Photograph Vault: click a series, then a plate ***")
@@ -152,6 +159,64 @@ def photographs():
         for i in range(1, len(s["plates"]) + 1):
             plate_page(s, i)
     library()
+    for n in range(1, len(FEAT) + 1):
+        feat_page(n)
+
+
+def feat_find(ref):
+    for s in SERIES:
+        if s["slug"] == ref[0]:
+            return "s", s, s["plates"][ref[1] - 1]
+    for c in COLS:
+        if c["slug"] == ref[0]:
+            return "c", c, c["items"][ref[1] - 1]
+    raise KeyError(ref)
+
+
+def feat_src(r, ref, big=False):
+    kind, g, it = feat_find(ref)
+    if kind == "s":
+        return img(r, it["img"], 1000 if big else 500)
+    return lth(r, it, "full" if big else "thumb")
+
+
+def feat_alt(ref):
+    kind, g, it = feat_find(ref)
+    return it["alt"] if kind == "s" else lib_alt(g, ref[1])
+
+
+def feat_name(ref):
+    kind, g, it = feat_find(ref)
+    return plate_label(g, ref[1]) if kind == "s" else f'{g["name"]} No. {ref[1]}'
+
+
+def feat_link(r, ref):
+    kind, g, it = feat_find(ref)
+    base = f'{r}photographs/' + ("" if kind == "s" else "library/")
+    return f'{base}{g["slug"]}/', g["name"], f'{base}{g["slug"]}/{ref[1]}.html'
+
+
+def feat_page(i):
+    p = f"photographs/featured/{i}.html"
+    r = rel(p)
+    n = len(FEAT)
+    ref = FEAT[i - 1]
+    pv, nx = (n if i == 1 else i - 1), (1 if i == n else i + 1)
+    gurl, gname, purl = feat_link(r, ref)
+    film = "".join(
+        f'<a href="{j}.html"{" aria-current=\"true\"" if j == i else ""}><img src="{feat_src(r, q)}" alt="{E(feat_alt(q))}" loading="lazy"></a>'
+        for j, q in enumerate(FEAT, 1))
+    body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <a href="../">Photographs</a> &gt; <b>Featured {i}</b></p>
+<div class="pnav"><a class="btn" id="prev" href="{pv}.html">&lt;&lt; Prev</a><span>Featured <b>{i}</b> of {n}</span><a class="btn" href="../">Back to the vault</a><a class="btn" id="next" href="{nx}.html">Next &gt;&gt;</a></div>
+<div class="stage bev"><img src="{feat_src(r, ref, True)}" alt="{E(feat_alt(ref))}"></div>
+<table class="meta bev">
+<tr><th>Photograph</th><td>{E(feat_name(ref))}</td></tr>
+<tr><th>From</th><td><a href="{gurl}">{E(gname)}</a> &nbsp;<span class="small">(<a href="{purl}">see it in its series</a>)</span></td></tr></table>
+<hr class="hr">
+<h2>More featured</h2>
+<div class="film">{film}</div>
+<p class="note" style="margin-top:8px">Tip: the left and right arrow keys move between photographs.</p>"""
+    page(p, feat_name(ref), body, active="Photographs", ticker=f"*** Featured · {i} of {n} ***")
 
 
 # ---------------- the full library ----------------
