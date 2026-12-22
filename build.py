@@ -141,17 +141,12 @@ def photographs():
         for n, ref in enumerate(FEAT, 1))
     body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <b>Photographs</b></p>
 <h1>The Photograph Vault</h1>
-<p>A hand-picked wall up top. Below it, every series and collection, {sum(len(s["plates"]) for s in SERIES) + sum(len(c["items"]) for c in COLS)} photographs in all.</p>
+<p>A hand-picked wall up top. Below it, every collection, {sum(len(s["plates"]) for s in SERIES) + sum(len(c["items"]) for c in COLS)} photographs in all.</p>
 <h2>Featured</h2>
 <div class="wall">{wall}</div>
 <hr class="hr">
-<h2>Series</h2>
-<p class="small">Jump to: {jump}</p>
-<table class="ser bev">{rows}</table>
-<hr class="hr">
-<h2>More collections</h2>
-<p>Everything else from the darkroom and the camera bag. <a href="library/">See them all on one page &gt;&gt;</a></p>
-{lib_table(r, "library/")}"""
+<h2>Collections</h2>
+<table class="ser bev">{rows}{lib_table(r, "library/", bare=True)}</table>"""
     page(p, "Photographs", body, active="Photographs",
          ticker="*** The Photograph Vault: click a series, then a plate ***")
     for k, s in enumerate(SERIES):
@@ -228,7 +223,7 @@ def lib_alt(c, i):
     return f'{c["name"]}, photograph {i}'
 
 
-def lib_table(r, base):
+def lib_table(r, base, bare=False):
     rows = ""
     for c in COLS:
         n = len(c["items"])
@@ -236,7 +231,7 @@ def lib_table(r, base):
                         for i, it in enumerate(c["items"][:5], 1))
         rows += (f'<tr><td class="nm"><a href="{base}{c["slug"]}/">{E(c["name"])}</a><br><span class="note">{n} photograph{"s" if n != 1 else ""}</span></td>'
                  f'<td><div class="strip">{strip}<a class="small" href="{base}{c["slug"]}/">enter &gt;&gt;</a></div></td></tr>')
-    return f'<table class="ser bev">{rows}</table>'
+    return rows if bare else f'<table class="ser bev">{rows}</table>'
 
 
 def library():
