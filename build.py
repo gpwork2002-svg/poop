@@ -11,6 +11,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
 DATA = json.load(open(os.path.join(ROOT, "content", "photographs.json"), encoding="utf-8"))
 SERIES = DATA["series"]
+LIB = json.load(open(os.path.join(ROOT, "content", "library.json"), encoding="utf-8"))
+COLS = LIB["collections"]
 OPENED = "2026-12-20"   # the odometer counts days since this date
 UPDATED = "12/21/2026"
 E = html.escape
@@ -135,15 +137,96 @@ def photographs():
                  f'<td><div class="strip">{strip}<a class="small" href="{s["slug"]}/">enter &gt;&gt;</a></div></td></tr>')
     body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <b>Photographs</b></p>
 <h1>The Photograph Vault</h1>
-<p>Pick a series to step inside. Every plate has its own page with the details.</p>
+<p>Start with the featured series below, or dig through <a href="library/">the full library</a> of {sum(len(c["items"]) for c in COLS)} photographs.</p>
+<h2>Featured series</h2>
 <p class="small">Jump to: {jump}</p>
-<table class="ser bev">{rows}</table>"""
+<table class="ser bev">{rows}</table>
+<hr class="hr">
+<h2>The full library</h2>
+<p>Everything else from the darkroom and the camera bag, sorted into collections.</p>
+{lib_table(r, "library/")}"""
     page(p, "Photographs", body, active="Photographs",
          ticker="*** The Photograph Vault: click a series, then a plate ***")
     for k, s in enumerate(SERIES):
         series_page(s, k)
         for i in range(1, len(s["plates"]) + 1):
             plate_page(s, i)
+    library()
+
+
+# ---------------- the full library ----------------
+def lth(r, it, size="thumb"):
+    return f'{r}img/lib/{size}/{it["id"]}.jpg'
+
+
+def lib_alt(c, i):
+    return f'{c["name"]}, photograph {i}'
+
+
+def lib_table(r, base):
+    rows = ""
+    for c in COLS:
+        n = len(c["items"])
+        strip = "".join(f'<a href="{base}{c["slug"]}/{i}.html"><img src="{lth(r, it)}" alt="{E(lib_alt(c, i))}" loading="lazy"></a>'
+                        for i, it in enumerate(c["items"][:5], 1))
+        rows += (f'<tr><td class="nm"><a href="{base}{c["slug"]}/">{E(c["name"])}</a><br><span class="note">{n} photograph{"s" if n != 1 else ""}</span></td>'
+                 f'<td><div class="strip">{strip}<a class="small" href="{base}{c["slug"]}/">enter &gt;&gt;</a></div></td></tr>')
+    return f'<table class="ser bev">{rows}</table>'
+
+
+def library():
+    p = "photographs/library/index.html"
+    r = rel(p)
+    total = sum(len(c["items"]) for c in COLS)
+    jump = " | ".join(f'<a href="{c["slug"]}/">{E(c["name"])}</a>' for c in COLS)
+    body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <a href="../">Photographs</a> &gt; <b>The full library</b></p>
+<h1>The Full Library</h1>
+<p>{total} photographs in {len(COLS)} collections. For the finished series, go back to the <a href="../">featured series</a>.</p>
+<p class="small">Jump to: {jump}</p>
+{lib_table(r, "")}"""
+    page(p, "The full library", body, active="Photographs",
+         ticker=f"*** The full library: {total} photographs ***")
+    for k, c in enumerate(COLS):
+        lib_col(c, k)
+        for i in range(1, len(c["items"]) + 1):
+            lib_plate(c, i)
+
+
+def lib_col(c, k):
+    p = f"photographs/library/{c['slug']}/index.html"
+    r = rel(p)
+    th = "".join(f'<a href="{i}.html"><img class="th" src="{lth(r, it)}" alt="{E(lib_alt(c, i))}" loading="lazy"></a>'
+                 for i, it in enumerate(c["items"], 1))
+    nxt = COLS[(k + 1) % len(COLS)]
+    body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <a href="../../">Photographs</a> &gt; <a href="../">Library</a> &gt; <b>{E(c["name"])}</b></p>
+<h1>{E(c["name"])}</h1>
+<p class="note">{len(c["items"])} photographs</p>
+<div class="thumbs">{th}</div>
+<p class="small" style="margin-top:14px"><a href="../">&lt;&lt; All collections</a> &nbsp;|&nbsp; Next: <a href="../{nxt["slug"]}/">{E(nxt["name"])} &gt;&gt;</a></p>"""
+    page(p, c["name"], body, active="Photographs", ticker=f"*** {c['name']}: click any photograph to see it large ***")
+
+
+def lib_plate(c, i):
+    p = f"photographs/library/{c['slug']}/{i}.html"
+    r = rel(p)
+    items = c["items"]
+    n = len(items)
+    it = items[i - 1]
+    pv, nx = (n if i == 1 else i - 1), (1 if i == n else i + 1)
+    lo = max(1, min(i - 6, n - 12))
+    film = "".join(
+        f'<a href="{j}.html"{" aria-current=\"true\"" if j == i else ""}><img src="{lth(r, items[j-1])}" alt="{E(lib_alt(c, j))}" loading="lazy"></a>'
+        for j in range(lo, min(n, lo + 12) + 1))
+    body = f"""<p class="crumb">You are here: <a href="{r}">Home</a> &gt; <a href="../../">Photographs</a> &gt; <a href="../">Library</a> &gt; <a href="./">{E(c["name"])}</a> &gt; <b>No. {i}</b></p>
+<div class="pnav"><a class="btn" id="prev" href="{pv}.html">&lt;&lt; Prev</a><span><b>{i}</b> of {n}</span><a class="btn" href="./">Back to collection</a><a class="btn" id="next" href="{nx}.html">Next &gt;&gt;</a></div>
+<div class="stage bev"><img src="{lth(r, it, "full")}" alt="{E(lib_alt(c, i))}"></div>
+<table class="meta bev">
+<tr><th>Photograph</th><td>{E(c["name"])} No. {i}</td></tr>
+<tr><th>Collection</th><td><a href="./">{E(c["name"])}</a></td></tr></table>
+<hr class="hr">
+<div class="film">{film}</div>
+<p class="note" style="margin-top:8px">Tip: the left and right arrow keys move between photographs.</p>"""
+    page(p, f'{c["name"]} No. {i}', body, active="Photographs", ticker=f"*** {c['name']} · {i} of {n} ***")
 
 
 def series_bar(s, r):
