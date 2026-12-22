@@ -1,34 +1,18 @@
 {
  "series": [
   {
-   "slug": "miasma",
-   "name": "Miasma",
-   "years": "2022 to 2024",
-   "medium": "Black and white panoramic prints, 24 × 65 in.",
+   "slug": "oscitation",
+   "name": "Oscitation",
+   "years": "2024",
+   "medium": "Tintypes, 5 × 4 in.",
    "plates": [
     {
-     "img": "miasma-ridge",
-     "alt": "Fog settling below a forested ridge"
+     "img": "oscitation-1",
+     "alt": "Tintype portrait of a person with long fair hair, mid-yawn"
     },
     {
-     "img": "miasma-trees",
-     "alt": "Two trees standing in thick fog"
-    },
-    {
-     "img": "miasma-river",
-     "alt": "A river bend under morning fog"
-    },
-    {
-     "img": "miasma-canyon",
-     "alt": "Fog filling a forested canyon"
-    },
-    {
-     "img": "miasma-lone-tree",
-     "alt": "A lone tree at the edge of dense fog"
-    },
-    {
-     "img": "miasma-headlands",
-     "alt": "Headlands and surf fading into fog"
+     "img": "oscitation-2",
+     "alt": "Tintype portrait of a person in a torn sweater, mid-yawn"
     }
    ]
   },
@@ -45,22 +29,6 @@
     {
      "img": "fury-hands",
      "alt": "Tintype of a person clutching their face with both hands"
-    }
-   ]
-  },
-  {
-   "slug": "oscitation",
-   "name": "Oscitation",
-   "years": "2024",
-   "medium": "Tintypes, 5 × 4 in.",
-   "plates": [
-    {
-     "img": "oscitation-1",
-     "alt": "Tintype portrait of a person with long fair hair, mid-yawn"
-    },
-    {
-     "img": "oscitation-2",
-     "alt": "Tintype portrait of a person in a torn sweater, mid-yawn"
     }
    ]
   },
@@ -89,6 +57,38 @@
     {
      "img": "tintype-hat",
      "alt": "Tintype portrait of a person with a knit hat pulled over their eyes"
+    }
+   ]
+  },
+  {
+   "slug": "miasma",
+   "name": "Miasma",
+   "years": "2022 to 2024",
+   "medium": "Black and white panoramic prints, 24 × 65 in.",
+   "plates": [
+    {
+     "img": "miasma-ridge",
+     "alt": "Fog settling below a forested ridge"
+    },
+    {
+     "img": "miasma-trees",
+     "alt": "Two trees standing in thick fog"
+    },
+    {
+     "img": "miasma-river",
+     "alt": "A river bend under morning fog"
+    },
+    {
+     "img": "miasma-canyon",
+     "alt": "Fog filling a forested canyon"
+    },
+    {
+     "img": "miasma-lone-tree",
+     "alt": "A lone tree at the edge of dense fog"
+    },
+    {
+     "img": "miasma-headlands",
+     "alt": "Headlands and surf fading into fog"
     }
    ]
   },
@@ -125,6 +125,18 @@
     {
      "img": "ph-bunting",
      "alt": "Coloured bunting in front of a banner, seen through a fence"
+    }
+   ]
+  },
+  {
+   "slug": "landscapes",
+   "name": "Landscapes",
+   "years": "",
+   "medium": "8 × 10 film.",
+   "plates": [
+    {
+     "img": "sonoma",
+     "alt": "A rocky hillside above dense ground cover"
     }
    ]
   },
@@ -173,18 +185,6 @@
     {
      "img": "flower-wall",
      "alt": "Purple flowers climbing an old factory building"
-    }
-   ]
-  },
-  {
-   "slug": "landscapes",
-   "name": "Landscapes",
-   "years": "",
-   "medium": "8 × 10 film.",
-   "plates": [
-    {
-     "img": "sonoma",
-     "alt": "A rocky hillside above dense ground cover"
     }
    ]
   },

@@ -20,8 +20,8 @@ NAV = [("Home", ""), ("Photographs", "photographs/"), ("Papers", "papers/"),
        ("About Me", "about/"), ("My CV", "cv/"), ("Guestbook", "guestbook/"), ("Links", "links/"),
        ("Contact", "contact/")]
 
-TICKER = ("*** Welcome to the Vaults! *** Now developing: wet plate collodion, winter 2026–27 "
-          "*** Joining Chacruna's video and media team January 2027 *** Sign the guestbook before you go! ***")
+TICKER = ("*** Now: digitizing the Terence McKenna Archive *** January 2027: joining the Chacruna Institute video and media team "
+          "*** In the darkroom: new wet plates this winter *** Say hello in the guestbook ***")
 
 
 def page(path, title, body, active=None, ticker=TICKER, desc=None):
@@ -49,7 +49,7 @@ def page(path, title, body, active=None, ticker=TICKER, desc=None):
 <div class="cols">
 <aside class="side"><h2>~ NAVIGATE ~</h2><nav aria-label="Main">{nav}</nav>
 <div class="ctr">The vaults have been open<br><span class="odo" id="odo" data-since="{OPENED}">0001</span><small>days</small></div>
-<div class="best">Best viewed at<br><b>800 x 600</b><br>with an open mind</div></aside>
+</aside>
 <main id="main">{body}
 <p class="foot"><a href="{r}guestbook/">Sign my Guestbook</a> | <a href="{r}contact/">Contact</a> | <a href="https://www.instagram.com/thegabrielpaiva/">Instagram</a><br>
 <span>Last updated {UPDATED} · gabrielazzolinipaiva.com</span></p>
@@ -78,7 +78,7 @@ def series_line(s):
 
 
 def plate_label(s, i):
-    return f"{s['name']}, plate {i}"
+    return f"{s['name']} No. {i}"
 
 
 # ---------------- home ----------------
@@ -97,10 +97,10 @@ def home():
 <h2>Where I am now</h2>
 <div class="now">
 <a class="nowbox bev" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>Visit the archive room &gt;&gt;</em></a>
-<a class="nowbox bev" href="https://chacruna.net/"><b>Chacruna Institute</b><span>Video and Media Support Intern. Starting January 2027.</span><span>Joining the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</span><em>chacruna.net &gt;&gt;</em></a>
+<a class="nowbox bev" href="https://chacruna.net/"><b>Chacruna Institute</b><span>Video and Media Support Intern, starting the week of January 18, 2027.</span><span>Joining the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</span><em>chacruna.net &gt;&gt;</em></a>
 </div>
 <hr class="hr">
-<h2>What's New? <span class="blink">NEW!</span></h2>
+<h2>What's New?</h2>
 <ul class="news">
 <li><b>12/2026</b> The Vaults are open! Photographs, papers and my CV.</li>
 <li><b>01/2027</b> Joining the <a href="https://chacruna.net/">Chacruna Institute</a> video and media team.</li>
@@ -250,7 +250,7 @@ def archive():
 <div class="uc"><div><b>UNDER CONSTRUCTION:</b> images from the archive will appear here only with the Archive's OK.</div></div>
 <hr class="hr">
 <h2>Chacruna Institute</h2>
-<p><b>Video and Media Support Intern</b>, starting January 2027.</p>
+<p><b>Video and Media Support Intern</b>, starting the week of January 18, 2027.</p>
 <p>Joining the video and media team at the <a href="https://chacruna.net/">Chacruna Institute for Psychedelic Plant Medicines</a>.</p>"""
     page("archive/index.html", "Archive & Chacruna", body, active="Archive &amp; Chacruna")
 
@@ -275,7 +275,7 @@ def field_notes():
 
 def about():
     body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>About Me</b></p>
-<div class="welcome"><div><img class="bev" src="../img/tintype-smoke-500.jpg" alt="Tintype portrait of a man with a cigarette in his mouth"></div><div>
+<div class="welcome"><div><img class="bev" src="../img/portrait-500.jpg" alt="Portrait of Gabriel Azzolini Paiva, a tintype in warm sepia tones"></div><div>
 <h1>About</h1>
 <p>Gabriel Azzolini Paiva is a photographer, researcher, and archivist based in the San Francisco Bay Area, where he grew up. His work centers on the history and culture of psychedelics, and on keeping that history alive as the field changes.</p>
 <p>At the Terence McKenna Archive, Gabriel digitizes and preserves Terence McKenna's journals, correspondence, photographs, and manuscripts from 1965 to 1999, making them available for research for years to come. In January 2027 he joins the Chacruna Institute as part of its video and media team.</p></div></div>
@@ -289,16 +289,15 @@ def about():
 def cv():
     body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>My CV</b></p>
 <h1>Curriculum Vitae</h1>
-<p class="small">San Francisco Bay Area · <a href="https://www.linkedin.com/in/gabriel-paiva-808b64243/">LinkedIn</a> · <a href="https://www.instagram.com/thegabrielpaiva/">Instagram</a> · PDF copy coming soon</p>
+<p class="small">San Francisco Bay Area · <span class="em-print"></span><a href="https://www.linkedin.com/in/gabriel-paiva-808b64243/">LinkedIn</a> · <a href="https://www.instagram.com/thegabrielpaiva/">Instagram</a> · <a href="gabriel-azzolini-paiva-cv.pdf">Download the CV (PDF)</a></p>
 <div class="cv">
 <h2>Education</h2>
 <p><b>California Institute of Integral Studies</b>, B.S. Psychedelic Studies <span class="when">August 2026 · inaugural cohort</span><br>Senior thesis: "Communication as Catalyst," advised by Dr. Anne Huffman.</p>
 <p><b>San Francisco State University</b>, B.A. coursework in Studio Art &amp; Art History <span class="when">2024 to 2025 · transferred to CIIS</span></p>
 <p><b>Diablo Valley College</b>, A.A. Photography <span class="when">2022 to 2024</span></p>
 <h2>Experience</h2>
-<p><b>Chacruna Institute</b>, Video and Media Support Intern <span class="when">from January 2027</span></p>
+<p><b>Chacruna Institute</b>, Video and Media Support Intern <span class="when">from January 2027</span><br>Supporting the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</p>
 <p><b>Terence McKenna Archive (Lux Natura)</b>, Photography &amp; Digitization Intern <span class="when">December 2025 to now</span><br>Preservation digitization of journals, correspondence, prints and manuscripts, 1965 to 1999; metadata, handling and quality control; donor accession reconciliation; audio catalogue audit.</p>
-<p><b>GP.Canna</b>, Founder &amp; Principal Photographer <span class="when">2025 to now</span><br>Botanical, extract and product photography for Bay Area brands.</p>
 <p><b>Camera West</b>, Event Coordinator, Workshop Lead &amp; Product Photographer <span class="when">2023 to 2025</span><br>Events and workshops, product photography, and photo archive management.</p>
 <p><b>Diablo Valley College</b>, Darkroom Teaching Assistant <span class="when">2022 to 2023</span></p>
 <h2>Exhibitions</h2>
@@ -348,7 +347,7 @@ def contact():
 <ul class="news">
 <li>Instagram: <a href="https://www.instagram.com/thegabrielpaiva/">@thegabrielpaiva</a></li>
 <li>LinkedIn: <a href="https://www.linkedin.com/in/gabriel-paiva-808b64243/">Gabriel Paiva</a></li>
-<li>E-mail: address coming soon</li>
+<li>E-mail: <a class="em" data-u="gpwork2002" data-d="gmail.com" href="#">gpwork2002 [at] gmail [dot] com</a></li>
 </ul>"""
     page("contact/index.html", "Contact", body, active="Contact")
 

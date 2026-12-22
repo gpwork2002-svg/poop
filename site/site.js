@@ -12,3 +12,9 @@
     if (a) location.href = a.href;
   });
 }
+{
+  for (const a of document.querySelectorAll('a.em')) {
+    const addr = a.dataset.u + '@' + a.dataset.d;
+    a.href = 'mailto:' + addr; a.textContent = addr;
+  }
+}
