@@ -503,5 +503,11 @@ if __name__ == "__main__":
             shutil.rmtree(full)
     home(); photographs(); papers(); archive(); commissions(); field_notes()
     about(); cv(); guestbook(); links(); contact(); notfound()
+    # the CV PDF lives in cv/, which the clean step above removes, so remake it
+    import subprocess
+    if shutil.which("node"):
+        subprocess.run(["node", os.path.join(ROOT, "tools", "cv-pdf.js")], check=False)
+    else:
+        print("note: node not found, CV PDF not rebuilt (run node tools/cv-pdf.js)")
     n = sum(1 for _, _, fs in os.walk(OUT) for f in fs if f.endswith(".html"))
     print(f"built {n} pages into site/")
