@@ -89,6 +89,7 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
   one CV line), not as a main section.
 
+Dec 23: All Chacruna mentions removed from the site until Gabriel officially starts (wording saved in docs/chacruna-on-hold.md). Nav item renamed "The Archive".
 Dec 23: No McKenna Archive "room" on the site (Gabriel). The job stays in bio/CV and on the Archive & Chacruna page, with no archive images.
 
 Dec 22 (Gabriel's answers to the 27 questions):

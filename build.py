@@ -19,11 +19,11 @@ UPDATED = "12/21/2026"
 E = html.escape
 
 NAV = [("Home", ""), ("Photographs", "photographs/"), ("Papers", "papers/"),
-       ("Archive &amp; Chacruna", "archive/"), ("Commissions", "commissions/"), ("Field Notes", "field-notes/"),
+       ("The Archive", "archive/"), ("Commissions", "commissions/"), ("Field Notes", "field-notes/"),
        ("About Me", "about/"), ("My CV", "cv/"), ("Guestbook", "guestbook/"), ("Links", "links/"),
        ("Contact", "contact/")]
 
-TICKER = ("*** Now: digitizing the Terence McKenna Archive *** January 2027: joining the Chacruna Institute video and media team "
+TICKER = ("*** Now: digitizing the Terence McKenna Archive "
           "*** In the darkroom: new wet plates this winter *** Say hello in the guestbook ***")
 
 
@@ -97,18 +97,16 @@ def home():
     body = f"""<div class="welcome"><div><img class="bev" src="img/oscitation-1-500.jpg" alt="Tintype portrait of a person with long fair hair, mid-yawn"><p class="cap">Oscitation, 2024</p></div>
 <div><h1>Welcome to my homepage!</h1>
 <p><b>Gabriel Azzolini Paiva</b> is a photographer, researcher, and archivist based in the San Francisco Bay Area, where he grew up. His work centers on the history and culture of psychedelics, and on keeping that history alive as the field changes.</p>
-<p>He digitizes Terence McKenna's journals, letters and photographs at the <a href="archive/">Terence McKenna Archive</a>, joins the Chacruna Institute's video and media team in January 2027, and has spent ten years in wet plate collodion, kallitype and large-format film. <a href="about/">Read more &gt;&gt;</a></p></div></div>
+<p>He digitizes Terence McKenna's journals, letters and photographs at the <a href="archive/">Terence McKenna Archive</a>, and has spent ten years in wet plate collodion, kallitype and large-format film. <a href="about/">Read more &gt;&gt;</a></p></div></div>
 <hr class="hr">
 <h2>Where I am now</h2>
 <div class="now">
-<a class="nowbox bev" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>More about this work &gt;&gt;</em></a>
-<a class="nowbox bev" href="https://chacruna.net/"><b>Chacruna Institute</b><span>Video and Media Support Intern, starting the week of January 18, 2027.</span><span>Joining the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</span><em>chacruna.net &gt;&gt;</em></a>
+<a class="nowbox bev" style="grid-column:1/-1" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>More about this work &gt;&gt;</em></a>
 </div>
 <hr class="hr">
 <h2>What's New?</h2>
 <ul class="news">
 <li><b>12/2026</b> The Vaults are open! Photographs, papers and my CV.</li>
-<li><b>01/2027</b> Joining the <a href="https://chacruna.net/">Chacruna Institute</a> video and media team.</li>
 <li><b>2026</b> <a href="papers/">Communication as Catalyst</a>, my senior thesis on psilocybin therapy.</li>
 <li><b>2024</b> <i>Entheogen</i>, solo show at the Martin Wong Gallery, SF State.</li>
 <li><b>2024</b> <a href="papers/#writing">The Modern Alchemist</a>, on wet plate, for <i>Tools of Time</i>.</li>
@@ -385,17 +383,14 @@ def papers():
 
 
 def archive():
-    body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>Archive &amp; Chacruna</b></p>
-<h1>Archive &amp; Media Work</h1>
+    body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>The Archive</b></p>
+<h1>Archive Work</h1>
 <h2>The Terence McKenna Archive</h2>
 <p><b>Photography &amp; Digitization Intern</b>, Lux Natura, San Francisco. December 2025 to now. Supervised by Klea McKenna.</p>
 <p>I digitize fragile primary-source material from 1965 to 1999: journals, correspondence, vintage photographic prints and manuscripts. Each piece becomes an uncompressed preservation master and an access copy, so it can be kept and studied for years to come.</p>
 <p>The work also covers careful handling, file structure, descriptive metadata and quality control, plus reconciling a donor accession against the master inventory and auditing the 458-item audio catalogue.</p>
-<hr class="hr">
-<h2>Chacruna Institute</h2>
-<p><b>Video and Media Support Intern</b>, starting the week of January 18, 2027.</p>
-<p>Joining the video and media team at the <a href="https://chacruna.net/">Chacruna Institute for Psychedelic Plant Medicines</a>.</p>"""
-    page("archive/index.html", "Archive & Chacruna", body, active="Archive &amp; Chacruna")
+"""
+    page("archive/index.html", "The Archive", body, active="The Archive")
 
 
 def commissions():
@@ -421,7 +416,7 @@ def about():
 <div class="welcome"><div><img class="bev" src="../img/portrait-500.jpg" alt="Portrait of Gabriel Azzolini Paiva, a tintype in warm sepia tones"></div><div>
 <h1>About</h1>
 <p>Gabriel Azzolini Paiva is a photographer, researcher, and archivist based in the San Francisco Bay Area, where he grew up. His work centers on the history and culture of psychedelics, and on keeping that history alive as the field changes.</p>
-<p>At the Terence McKenna Archive, Gabriel digitizes and preserves Terence McKenna's journals, correspondence, photographs, and manuscripts from 1965 to 1999, making them available for research for years to come. In January 2027 he joins the Chacruna Institute as part of its video and media team.</p></div></div>
+<p>At the Terence McKenna Archive, Gabriel digitizes and preserves Terence McKenna's journals, correspondence, photographs, and manuscripts from 1965 to 1999, making them available for research for years to come.</p></div></div>
 <p>Gabriel was part of the inaugural cohort of the B.S. in Psychedelic Studies at the California Institute of Integral Studies. His research has explored psilocybin-assisted therapy, the pharmacology and Mazatec ritual context of Salvia divinorum, and psychedelic policy in California. His senior thesis, "Communication as Catalyst," looked at how therapists talk with patients before, during, and after psilocybin therapy.</p>
 <p>Before CIIS, Gabriel trained as a photographer, and he has spent ten years working in analog and historic processes, including wet plate collodion, kallitype, and large-format film. He earned an A.A. in Photography at Diablo Valley College, where two of his works were acquired into the permanent collection, and studied studio art at San Francisco State University, where his solo exhibition <i>Entheogen</i> showed at the Martin Wong Gallery in 2024. He has written about historic processes for Camera West's <i>Tools of Time</i>, and his photographs have appeared in <i>Float</i>, <i>Pepper</i>, <i>Olney</i>, and <i>Uncoiled</i>.</p>
 <p>Gabriel believes art and culture are how ideas about consciousness reach people, and that the field's history deserves the same care as its science.</p>
@@ -439,7 +434,6 @@ def cv():
 <p><b>San Francisco State University</b>, B.A. coursework in Studio Art &amp; Art History <span class="when">2024 to 2025 · transferred to CIIS</span></p>
 <p><b>Diablo Valley College</b>, A.A. Photography <span class="when">2022 to 2024</span></p>
 <h2>Experience</h2>
-<p><b>Chacruna Institute</b>, Video and Media Support Intern <span class="when">from January 2027</span><br>Supporting the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</p>
 <p><b>Terence McKenna Archive (Lux Natura)</b>, Photography &amp; Digitization Intern <span class="when">December 2025 to now</span><br>Preservation digitization of journals, correspondence, prints and manuscripts, 1965 to 1999; metadata, handling and quality control; donor accession reconciliation; audio catalogue audit.</p>
 <p><b>Camera West</b>, Event Coordinator, Workshop Lead &amp; Product Photographer <span class="when">2023 to 2025</span><br>Events and workshops, product photography, and photo archive management.</p>
 <p><b>Diablo Valley College</b>, Darkroom Teaching Assistant <span class="when">2022 to 2023</span></p>
@@ -475,7 +469,6 @@ def links():
     body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>Links</b></p>
 <h1>Links</h1>
 <ul class="news">
-<li><a href="https://chacruna.net/">Chacruna Institute for Psychedelic Plant Medicines</a></li>
 <li><a href="https://www.ciis.edu/">California Institute of Integral Studies</a></li>
 </ul>
 <hr class="hr">
