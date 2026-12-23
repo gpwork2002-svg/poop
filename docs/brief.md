@@ -89,6 +89,8 @@ Art and culture are "the way to connect to masses and create exponential change.
 - Proposal (not yet confirmed): gp.canna commercial cannabis work lives elsewhere (own site or
   one CV line), not as a main section.
 
+Dec 23: No McKenna Archive "room" on the site (Gabriel). The job stays in bio/CV and on the Archive & Chacruna page, with no archive images.
+
 Dec 22 (Gabriel's answers to the 27 questions):
 - Contact e-mail: gpwork2002@gmail.com is fine to start (Gabriel's explicit exception to the CLAUDE.md rule). It is assembled by script on the Contact page so scrapers miss it. Phone stays off.
 - he/his everywhere. Portrait 2c-warm-close.jpg on About.

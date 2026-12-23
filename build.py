@@ -101,7 +101,7 @@ def home():
 <hr class="hr">
 <h2>Where I am now</h2>
 <div class="now">
-<a class="nowbox bev" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>Visit the archive room &gt;&gt;</em></a>
+<a class="nowbox bev" href="archive/"><b>Terence McKenna Archive</b><span>Photography &amp; Digitization Intern, Lux Natura, San Francisco. Since December 2025.</span><span>Digitizing journals, letters, photographs and manuscripts from 1965 to 1999 for preservation and research.</span><em>More about this work &gt;&gt;</em></a>
 <a class="nowbox bev" href="https://chacruna.net/"><b>Chacruna Institute</b><span>Video and Media Support Intern, starting the week of January 18, 2027.</span><span>Joining the video and media team at the Chacruna Institute for Psychedelic Plant Medicines.</span><em>chacruna.net &gt;&gt;</em></a>
 </div>
 <hr class="hr">
@@ -117,7 +117,6 @@ def home():
 <h2>The Photograph Vault</h2>
 <p class="small">{len(SERIES)} series so far. <a href="photographs/">Enter the vault &gt;&gt;</a></p>
 <div class="thumbs">{th}</div>
-<div class="uc"><div><b>UNDER CONSTRUCTION:</b> the McKenna Archive room opens once the Archive gives the OK.</div></div>
 <hr class="hr">
 <div class="ring bev">This site is a member of the <b>Psychedelic History Webring</b> (coming soon)
 <div class="row"><span class="btn">&lt;&lt; Prev</span><span class="btn">Random</span><a class="btn" href="links/">List Sites</a><span class="btn">Next &gt;&gt;</span></div></div>"""
@@ -386,13 +385,12 @@ def papers():
 
 
 def archive():
-    body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>McKenna Archive</b></p>
+    body = """<p class="crumb">You are here: <a href="../">Home</a> &gt; <b>Archive &amp; Chacruna</b></p>
 <h1>Archive &amp; Media Work</h1>
 <h2>The Terence McKenna Archive</h2>
 <p><b>Photography &amp; Digitization Intern</b>, Lux Natura, San Francisco. December 2025 to now. Supervised by Klea McKenna.</p>
 <p>I digitize fragile primary-source material from 1965 to 1999: journals, correspondence, vintage photographic prints and manuscripts. Each piece becomes an uncompressed preservation master and an access copy, so it can be kept and studied for years to come.</p>
 <p>The work also covers careful handling, file structure, descriptive metadata and quality control, plus reconciling a donor accession against the master inventory and auditing the 458-item audio catalogue.</p>
-<div class="uc"><div><b>UNDER CONSTRUCTION:</b> images from the archive will appear here only with the Archive's OK.</div></div>
 <hr class="hr">
 <h2>Chacruna Institute</h2>
 <p><b>Video and Media Support Intern</b>, starting the week of January 18, 2027.</p>
